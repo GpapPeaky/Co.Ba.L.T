@@ -2,6 +2,7 @@
 
 #include "CBLT_raylib.hpp"
 #include "CBLT_Util.hpp"
+#include "CBLT_Settings.hpp"
 
 namespace CBLT {
     // Sound class enumerator, index to the sound vector of the sound system

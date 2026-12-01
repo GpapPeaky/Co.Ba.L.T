@@ -100,64 +100,9 @@ namespace CBLT {
             std::transform(dir.begin(), dir.end(), dir.begin(), ::tolower);
 
             // Search token, this is token by token search, very expensive but ehh 
-            if (dir == "f") {
-                if (directiveParam.empty()) {
-                    dr.message = "CBLT_ERR: NO TOKEN GIVEN TO FIND";        
-                    dr.messageType = ConsoleMessage::DIRECTIVE_ERROR;        
 
-                    CBLT::Utils::Err::Log("DIRECTIVE FAIL: FIND <NOTOKEN>");
-
-                    dirRes = dr;
-
-                    return;
-                } else {
-                    if (Q.Size() > 0) {
-                        CBLT::Utils::Err::Log("DIRECTIVE: FIND " + directiveParam);
-
-                        File& f = Q.Active();
-                        std::vector<std::string> lines = f.GetLines();
-                        std::vector<std::vector<Token>> tokens = f.Tokens();
-
-                        for (UT::llui32 i = 0 ; i < lines.size() ; i++) {
-                            for (Token t : tokens.at(i)) {
-                                // Extract the tokens
-                                std::string_view lineView(lines[i]);
-                                std::string_view tokenText = lineView.substr(t.col, t.len);
-                            
-                                std::string tokenScouted = std::string(tokenText);
-
-                                if (tokenScouted == directiveParam) {
-                                    f.Cursors().Primary().SetAt(t.col, i, f.GetCurrentLine(i)); // Set cursor there immediately
-
-                                    Toggle();
-                                    return;
-                                }
-                            }
-                        }
-
-                        dr.message = "CBLT_ERR: TOKEN GIVEN NOT FOUND INSIDE " + f.Name();
-                        dr.messageType = ConsoleMessage::INFO;
-
-                        dirRes = dr;
-    
-                        return;
-                    } else {
-                        dr.message = "CBLT_ERR: NO OPEN FILE TO SEARCH";
-                        dr.messageType = ConsoleMessage::DIRECTIVE_ERROR;        
-    
-                        CBLT::Utils::Err::Log("DIRECTIVE FAIL: FIND <NAF>");   
-                    
-                        dirRes = dr;
-
-                        directive.Clear();
-                        
-                        return;
-                    }
-                }
-            }
-            
             // Palette switch
-            else if (dir == "pal") {
+            if (dir == "pal") {
                 if (directiveParam.empty()) {
                     dr.message = "CBLT_ERR: NO PALETTE NAME GIVEN TO SWITCH :" + dir;
                     dr.messageType = ConsoleMessage::DIRECTIVE_ERROR;
@@ -1037,8 +982,35 @@ namespace CBLT {
 
                 directive.Clear();
 
-                CBLT::Utils::Err::Log("DIRECTIVE: NQ" + optionsDir.string() + "setting.cbltconf");
+                CBLT::Utils::Err::Log("DIRECTIVE: NQ" + optionsDir.string() + "settings.cbltconf");
 
+                return;
+            }
+
+            // Open CBLT Resource file for fonts
+            else if (dir == "font") {
+                namespace fs = std::filesystem;
+
+                std::string installationPath = Sys::ResourcePath();
+
+                fs::path optionsDir = fs::path(installationPath) / "options";
+
+                Q.LoadFileToQueue("fonts.cbltconf", optionsDir.string());
+
+                directive.Clear();
+
+                CBLT::Utils::Err::Log("DIRECTIVE: NQ" + optionsDir.string() + "fonts.cbltconf");
+
+                return;
+            }
+
+            else if (dir == "aud") {
+                CBLT::Utils::Err::Log("DIRECTIVE: AUDIOTGL");
+                
+                gSettings.OPTION_AudioToggle = !gSettings.OPTION_AudioToggle; 
+
+                directive.Clear();
+                
                 return;
             }
 

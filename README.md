@@ -267,7 +267,6 @@ All command directives begin with `:`. Parameters are separated by a single spac
 | `:g <l>` | Go to line `l` |
 | `:gs` | Go to start of file |
 | `:ge` | Go to end of file |
-| `:f <token>` | Find first occurrence of identifier `token` |
 | `:gm <id>` | Go to mark by ID |
 | `:gml` | Go to the last mark |
 
@@ -299,6 +298,8 @@ All command directives begin with `:`. Parameters are separated by a single spac
 | `:sh <cmd>` | Open a local shell session in the current working directory |
 | `:pal <name>` | Switch the active colour palette |
 | `:set` | Open `settings.cbltconf` in the editor |
+| `:font` | Open `fonts.cbltconf` in the editor |
+| `:aud` | Toggle on/off audio |
 | `:log` | Open `dir.log` in the editor |
 | `:rst` | Reload `settings.cbltconf` and apply all settings |
 | `:msg <text>` | Display an info message |

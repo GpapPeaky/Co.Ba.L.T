@@ -48,6 +48,8 @@ namespace CBLT {
     }
         
     void SoundSystem::Play(CBLT::SoundClass index) {
+        if (!gSettings.OPTION_AudioToggle) return;
+
         if (index >= SoundClass::EDITOR_SOUNDS_COUNT) return;
 
         // Introduce a pitch variation as well!

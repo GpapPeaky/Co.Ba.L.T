@@ -25,6 +25,8 @@ namespace CBLT {
             AnimationProfile OPTION_ANIM_ConsoleCursor;                            // Animation profile for console cursor
             AnimationProfile OPTION_ANIM_ConsoleContent;                           // Animation profile for console content panning
 
+            bool OPTION_AudioToggle;                                               // Toggle audio
+
             // Read options/settings.cbltconf
             void ReadSettings(void);
     }; // Settings class

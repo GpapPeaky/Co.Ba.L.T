@@ -157,6 +157,17 @@ namespace CBLT {
                     Utils::gDbgFile << ("\t    Overshoot: " + std::to_string(this->OPTION_ANIM_ConsoleContent.overshoot) + "\n");
                     Utils::gDbgFile << ("\t    Stiffness: " + std::to_string(this->OPTION_ANIM_ConsoleContent.stiffness) + "\n");
                 }
+                else if  (token == "AUDIO") {
+                    if (value == "ON" || value == "on" || value == "On" || value == "oN" || value == "1") {
+                        this->OPTION_AudioToggle = true;
+
+                        Utils:: gDbgFile << ("READ SETTING: " + token + " AS " + value + "\n");
+                    } else { // Default is off
+                        this->OPTION_AudioToggle = false;
+
+                        Utils:: gDbgFile << ("READ SETTING: " + token + " AS OFF\n");
+                    }
+                }
                 else {
                     std::cerr <<  ("INVALID SETTINGS TOKEN AT LINE: " + line + "\n");
                 } 

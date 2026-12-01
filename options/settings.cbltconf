@@ -60,4 +60,14 @@
     ANIM_CONSOLE_CONTENT_PROFILE : console_content/ease
     ANIM_CONSOLE_PROFILE         : console/ease
     ANIM_FQ_PROFILE              : fq/ease
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+! Accepts values like 'ON' 'oN' 'On'  !
+! 'on' and '1'                        !
+! else it defaults to false 'off'     !
+! ... '0'                             !
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+    AUDIO                        : ON
+    
 %settings
