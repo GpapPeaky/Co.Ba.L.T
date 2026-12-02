@@ -1667,7 +1667,7 @@ namespace CBLT {
         UT::f32 textX;
         UT::f32 textY;
 
-        const UT::i32 guideMargin = 57;
+        const UT::i32 guideMargin = 0;
     
         const UT::i32 guideX = 5; // Small padding 
         const UT::i32 guideY = guideMargin + 5; // Small padding
