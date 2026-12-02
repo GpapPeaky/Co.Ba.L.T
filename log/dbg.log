@@ -1064,3 +1064,85 @@ FILE QUEUE ANIMATION PROFILE:
 	    Overshoot: 2000.000000
 	    Stiffness: 0.500000
 READ SETTING: AUDIO AS ON
+./assets/font/IBMPlexMono-Regular.ttf
+./assets/font/IBMPlexMono-Regular.ttf
+./assets/font/IBMPlexMono-Regular.ttf
+./assets/font/IBMPlexMono-Regular.ttf
+READING SETTINGS FROM ./options/settings.cbltconf 
+READ SETTING USER_TERMINAL_POSIX AS kitty
+READ SETTING USER_TERMINAL_WIN32 AS pwsh.exe
+READ SETTING PALETTE AS Stockholm
+READ SETTING CURSOR_SYMBOL AS HOLLOW
+READ SETTING TAB_SIZE AS 4
+READ SETTING ANIM_FILE_CURSOR_PROFILE AS cursor/ease
+FILE CURSOR ANIMATION PROFILE: 
+	    Damping:   0.750000
+	    Speed:     0.100000
+	    Overshoot: 0.000000
+	    Stiffness: 1.500000
+READ SETTING ANIM_CONSOLE_CURSOR_PROFILE AS console_cursor/ease
+CONSOLE CURSOR ANIMATION PROFILE: 
+	    Damping:   0.750000
+	    Speed:     0.100000
+	    Overshoot: 0.000000
+	    Stiffness: 1.500000
+READ SETTING ANIM_CONSOLE_CONTENT_PROFILE AS console_content/ease
+CONSOLE CONTENT ANIMATION PROFILE: 
+	    Damping:   0.750000
+	    Speed:     0.100000
+	    Overshoot: 0.000000
+	    Stiffness: 1.500000
+READ SETTING ANIM_CONSOLE_PROFILE AS console/ease
+CONSOLE ANIMATION PROFILE: 
+	    Damping:   0.750000
+	    Speed:     0.100000
+	    Overshoot: 0.000000
+	    Stiffness: 1.500000
+READ SETTING ANIM_FQ_PROFILE AS fq/ease
+FILE QUEUE ANIMATION PROFILE: 
+	    Damping:   0.750000
+	    Speed:     0.200000
+	    Overshoot: 2000.000000
+	    Stiffness: 0.500000
+READ SETTING: AUDIO AS ON
+READING SETTINGS FROM ./options/settings.cbltconf 
+READ SETTING USER_TERMINAL_POSIX AS kitty
+READ SETTING USER_TERMINAL_WIN32 AS pwsh.exe
+READ SETTING PALETTE AS Stockholm
+READ SETTING CURSOR_SYMBOL AS HOLLOW
+READ SETTING TAB_SIZE AS 4
+READ SETTING ANIM_FILE_CURSOR_PROFILE AS cursor/ease
+FILE CURSOR ANIMATION PROFILE: 
+	    Damping:   0.750000
+	    Speed:     0.100000
+	    Overshoot: 0.000000
+	    Stiffness: 1.500000
+READ SETTING ANIM_CONSOLE_CURSOR_PROFILE AS console_cursor/ease
+CONSOLE CURSOR ANIMATION PROFILE: 
+	    Damping:   0.750000
+	    Speed:     0.100000
+	    Overshoot: 0.000000
+	    Stiffness: 1.500000
+READ SETTING ANIM_CONSOLE_CONTENT_PROFILE AS console_content/ease
+CONSOLE CONTENT ANIMATION PROFILE: 
+	    Damping:   0.750000
+	    Speed:     0.100000
+	    Overshoot: 0.000000
+	    Stiffness: 1.500000
+READ SETTING ANIM_CONSOLE_PROFILE AS console/ease
+CONSOLE ANIMATION PROFILE: 
+	    Damping:   0.750000
+	    Speed:     0.100000
+	    Overshoot: 0.000000
+	    Stiffness: 1.500000
+READ SETTING ANIM_FQ_PROFILE AS fq/ease
+FILE QUEUE ANIMATION PROFILE: 
+	    Damping:   0.750000
+	    Speed:     0.200000
+	    Overshoot: 2000.000000
+	    Stiffness: 0.500000
+READ SETTING: AUDIO AS OFF
+./assets/font/IBMPlexMono-Regular.ttf
+./assets/font/IBMPlexMono-Regular.ttf
+./assets/font/IBMPlexMono-Regular.ttf
+./assets/font/IBMPlexMono-Regular.ttf
