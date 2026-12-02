@@ -395,6 +395,7 @@ ANIM_CONSOLE_CURSOR_PROFILE  : console_cursor/ease
 ANIM_CONSOLE_CONTENT_PROFILE : console_content/ease
 ANIM_CONSOLE_PROFILE         : console/ease
 ANIM_FQ_PROFILE              : fq/ease
+AUDIO                        : ON
 %settings
 ```
 
