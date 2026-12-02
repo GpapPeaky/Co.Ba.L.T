@@ -1,7 +1,7 @@
 #include "CBLT_Win.hpp"
 
 namespace CBLT {
-    std::string Version = std::string("CoBaLT v2.1.1");
+    std::string Version = std::string("CoBaLT v2.2.0 Bernadotte");
     
     namespace Win {
 
