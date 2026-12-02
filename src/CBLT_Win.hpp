@@ -3,6 +3,7 @@
 #include "CBLT_raylib.hpp"
 #include "CBLT_Util.hpp"
 
+#include <filesystem>
 #include <string>
 
 namespace CBLT {

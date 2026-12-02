@@ -8,7 +8,12 @@ namespace CBLT {
         void Init(void) {
             SetTraceLogLevel(LOG_ERROR);
 
-            Image icon = LoadImage("assets/icon/muse.png");
+            namespace fs = std::filesystem;
+
+            std::string rsPath = Sys::ResourcePath();
+            fs::path assetsDir = fs::path(rsPath) / "assets" / "icon" / "muse.png";
+
+            Image icon = LoadImage(assetsDir.c_str());
             
             const UT::ui32 screenWidth = 1720;
             const UT::ui32 screenHeight = 920;
