@@ -37,13 +37,13 @@
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 ! AVAILABLE CURSOR SYMBOLS              !
 !                                       !
-! UNDESCORE                             !
+! UNDERSCORE                            !
 ! BOX                                   !
 ! HOLLOW                                !
 ! LINE (def)                            !
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
-    CURSOR_SYMBOL            : HOLLOW
+    CURSOR_SYMBOL            : BOX
 
     TAB_SIZE                 : 4
 
