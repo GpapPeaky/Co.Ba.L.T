@@ -13,13 +13,13 @@
 
 %fonts
     !* Text font *!
-    TEXT_FONT            : IBMPlexMono-Regular 23
+    TEXT_FONT            : VCR_OSD_MONO 16
     !* Console font *!
-    CONSOLE_FONT         : IBMPlexMono-Regular 20
+    CONSOLE_FONT         : VCR_OSD_MONO 20
     
     !* Topbar info font *!
-    TOPBAR_FONT          : IBMPlexMono-Regular 24
+    TOPBAR_FONT          : VCR_OSD_MONO 18
     
     !* Filequeue entries font *!
-    FQ_FONT              : IBMPlexMono-Regular 20
+    FQ_FONT              : VCR_OSD_MONO 18
 %fonts

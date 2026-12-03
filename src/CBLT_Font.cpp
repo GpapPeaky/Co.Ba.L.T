@@ -29,19 +29,28 @@ namespace CBLT {
         return glyphs;
     }
 
-    void EditorFont::Load(std::string fontName) {
+    UT::b EditorFont::Load(std::string fontName) {
         auto glyphs = BuildGlyphSet();
     
         f = LoadFontEx(
             fontName.c_str(),
             size,
             glyphs.data(),
-            glyphs.size()
+            (UT::i32)glyphs.size()
         );
+
+        if (f.texture.id == 0) {
+            UE::Log("FAILED TO LOAD FONT: " + fontName + "\n");
+            UE::Log("LOADING DEFAULT <DG_One.ttf>\n");
+
+            return false;
+        }
     
         SetTextureFilter(f.texture, TEXTURE_FILTER_BILINEAR);
 
         name = fontName; // Saved for resizing
+
+        return true;
     }
 
     void EditorFont::Config(void) {
@@ -112,6 +121,7 @@ namespace CBLT {
 
         if (!in.is_open()) {
             UE::Log("FAILED TO OPEN FONT CONFIG: " + configPath.string() + "\n");
+
             return;
         }
 
@@ -159,33 +169,50 @@ namespace CBLT {
             }
 
             fs::path fontPath = assetPath / (fontName + ".ttf");
+            fs::path defaultPath = assetPath / "DG_One.ttf";
 
             if (token == "TEXT_FONT") {
                 gFont.size = fontSize;
-                gFont.Load(fontPath.string());
+                if (!gFont.Load(fontPath.string())) {
+                    gFont.Load(defaultPath.string());
+                }
 
                 Utils::gDbgFile << fontPath.string() << std::endl;
             }
             else if (token == "CONSOLE_FONT") {
                 gConsoleFont.size = fontSize;
-                gConsoleFont.Load(fontPath.string());
+                if(!gConsoleFont.Load(fontPath.string())) {
+                    gConsoleFont.Load(defaultPath.string());
+                }
 
                 Utils::gDbgFile << fontPath.string() << std::endl;
             }
             else if (token == "TOPBAR_FONT") {
                 gTopBarFont.size = fontSize;
-                gTopBarFont.Load(fontPath.string());
+                if (!gTopBarFont.Load(fontPath.string())) {
+                    gTopBarFont.Load(defaultPath.string());
+                }
 
                 Utils::gDbgFile << fontPath.string() << std::endl;
             }
             else if (token == "FQ_FONT") {
                 gFileQueueFont.size = fontSize;
-                gFileQueueFont.Load(fontPath.string());
+                if (!gFileQueueFont.Load(fontPath.string())) {
+                    gFileQueueFont.Load(defaultPath.string());
+                }
 
                 Utils::gDbgFile << fontPath.string() << std::endl;
             } 
             else {
                 UE::Log("UNKNOWN FONT TOKEN: " + token + "\n");
+
+                // fs::path defaultPath = assetPath / "DG_One.ttf";
+                // gFont.Load(defaultPath.string());
+                // gConsoleFont.Load(defaultPath.string());
+                // gTopBarFont.Load(defaultPath.string());
+                // gFileQueueFont.Load(defaultPath.string());
+
+                // Utils::gDbgFile << defaultPath.string() << std::endl;                
             }
 
 

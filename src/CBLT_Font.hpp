@@ -33,7 +33,7 @@ namespace CBLT {
             ~EditorFont(void);
 
             // Load a font from a specific file
-            void Load(std::string fontName);
+            UT::b Load(std::string fontName);
 
             // Create configurations
             void Config(void);
