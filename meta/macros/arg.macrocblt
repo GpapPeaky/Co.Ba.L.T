@@ -1,0 +1,5 @@
+! 1 argument
+%1
+
+! Only the first argument
+:msg @marg1

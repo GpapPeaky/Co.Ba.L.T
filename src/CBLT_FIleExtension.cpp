@@ -17,7 +17,7 @@ namespace CBLT {
         // CBLT::Utils::Err::Log("Assigning file extension for file " + path + " with extension " + extStr);
 
         // Cobalt scripting language
-        if (extStr == ".cbltconf" || extStr == ".marks" || extStr == ".pal") {
+        if (extStr == ".cbltconf" || extStr == ".marks" || extStr == ".pal" || extStr == ".macrocblt") {
             ext = EXT(CCF);
         }
 

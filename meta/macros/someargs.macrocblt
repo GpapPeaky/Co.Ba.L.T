@@ -1,0 +1,7 @@
+! Arguments vary
+%var
+
+! All arguments after the 3 
+! Ignore all previous ones
+! arg1 arg2 arg3 -->> use marg4...5...6...7...
+:msg @margs3 

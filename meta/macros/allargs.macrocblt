@@ -1,0 +1,4 @@
+! Arguments can vary
+%var
+
+:msg @margs

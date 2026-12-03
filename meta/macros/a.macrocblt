@@ -1,0 +1,7 @@
+! No arguments
+%0
+
+:msg This is a macro
+:w
+:mat 0
+:q
