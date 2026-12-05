@@ -1,0 +1,57 @@
+! Stockholm, basic editor palette.
+
+%pal
+    background : [0, 0, 0]
+    console : [255, 255, 255]
+    console_text : [255, 255, 255]
+    console_background : [0, 0, 0]
+    console_cursor : [255, 255, 255]
+    cursor : [255, 255, 255]
+    cursor_mode : [255, 255, 255]
+    text_seperators : [255, 255, 255]
+    line_info : [128, 128, 128]
+    file : [255, 255, 255]
+    cwd : [255, 255, 255]
+    cwd_dir : [96, 96, 96]
+    cwd_file : [160, 160, 160]
+    dirty : [192, 192, 192]
+    clean : [255, 255, 255]
+    text_base : [192, 192, 192]
+    text_lines : [192, 192, 192]
+    
+    selection_colour : [150, 150, 150]
+
+    msg_background : [0, 0, 0]
+    msg_foreground : [255, 255, 255]
+    msg_err : [64, 64, 64]
+    msg_guide : [64, 64, 64]
+    msg_info : [64, 64, 64]
+    msg_file_marks : [255, 255, 255]
+
+    ! file q entry
+    file_q_entry : [64, 64, 64]
+     
+    ! current open file in the q
+    current_file_entry : [192, 192, 192]
+    
+    ! file q background colour
+    file_q_color : [0, 0, 0]
+    
+    ! Open file colour in the console
+    open_file_color : [255, 255, 255]
+    
+    ! cursor fragment color
+    frag : [255, 255, 255]
+
+    ! post-lexical analysis, highlighting
+
+    lex_id : [192, 192, 192]
+    lex_comm : [255, 255, 255]
+    lex_key : [192, 192, 192]
+    lex_num : [192, 192, 192]
+    lex_op : [192, 192, 192]
+    lex_str : [192, 192, 192]
+    lex_pun : [192, 192, 192]
+    lex_misc : [192, 192, 192]
+    lex_func : [192, 192, 192]
+%pal
