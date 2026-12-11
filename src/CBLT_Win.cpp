@@ -13,7 +13,7 @@ namespace CBLT {
             std::string rsPath = Sys::ResourcePath();
             fs::path assetsDir = fs::path(rsPath) / "assets" / "icon" / "muse.png";
 
-            Image icon = LoadImage(assetsDir.c_str());
+            Image icon = LoadImage(assetsDir.string().c_str());
             
             const UT::ui32 screenWidth = 1720;
             const UT::ui32 screenHeight = 920;
